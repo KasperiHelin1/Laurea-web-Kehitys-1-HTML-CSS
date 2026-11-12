@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Työpaja 8</title>
+
+    <!-- CSS styles -->
+    <link rel="stylesheet" href="../WS07_AJAX/css/styles.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body class="ws8">
+
+    <h1>Työpaja 8: XML:n parsiminen JavaScriptillä</h1>
+    <hr />
+
+    <p>
+        Tässä harjoituksessa harjoittelemme AJAXin käyttöä
+        JavaScript-sovelluksissa. Käytä luentomateriaalia rinnalla
+        viitteenä näiden tehtävien aikana.
+        Jos teit harjoituksen viime kerralla, voit käyttää sitä
+        pohjana tässä. Ainoastaan datan formaatti ja parsiminen muuttuvat.
+    </p>
+
+    <hr />
+
+    <h2>Harjoitus 1: Käytännön haaste: OpenWeatherMap API</h2>
+
+    <p>
+        OpenWeatherMap on tunnettu säädatan tarjoaja verkossa.
+        Se tarjoaa API:n, jonka avulla kehittäjät voivat hakea säätietoja.
+        <a href="https://openweathermap.org/api">
+            Dokumentaatio löytyy täältä
+        </a>.
+    </p>
+
+    <p>
+        Tehtäväsi on kirjoittaa Sää-sovellus, joka näyttää
+        säätiedot käyttäjän toiveiden mukaan.
+        <b>
+            Huomaa, että sinun täytyy rekisteröityä
+            saadaksesi API-avaimen.
+        </b>
+    </p>
+
+    <ul>
+        <li>
+            Hae säätiedot OpenWeatherMap API:sta painikkeella.
+        </li>
+        <li>
+            Parsi XML-data ja näytä lämpötila, ilmankosteus ja pilvisyys.
+        </li>
+        <li>
+            Valitse kaupunki pudotusvalikosta.
+        </li>
+        <li>
+            Hae säätiedot kirjoittamalla kaupungin nimi.
+        </li>
+    </ul>
+
+    <hr />
+
+    <h2>Sääsovellus</h2>
+
+    <button id="fetchWeather">Hae data</button>
+
+    <p>Valitse kaupunki listalta:</p>
+
+    <select name="mySelect" id="city">
+        <option value="Helsinki">Helsinki</option>
+        <option value="Stockholm">Tukholma</option>
+        <option value="Rome">Rooma</option>
+        <option value="New York">New York</option>
+    </select>
+
+    <p>Tai kirjoita hakusana:</p>
+
+    <input
+        type="text"
+        id="citysearch"
+        placeholder="Kirjoita kaupungin nimi"
+    >
+
+    <button id="search">Hae</button>
+
+    <div id="weatherdata">
+        Säätiedot näkyvät täällä.
+    </div>
+
+</body>
+
+</html>
