@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elokuva Ruletti</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <main class="container">
+        <h1>Elokuva Ruletti</h1>
+
+        <form id="movie-form" class="movie-form" novalidate>
+            <div class="input-group">
+                <input type="text" id="movie-input"
+                       placeholder="Hae elokuvia..." required>
+                <span id="movie-error" class="error-message"></span>
+            </div>
+
+            <button type="submit">Hae</button>
+        </form>
+
+        <h2>Hakutulokset</h2>
+        <div id="search-results"></div>
+
+        <h2>Oma katselulista</h2>
+        <table id="movie-table">
+            <thead>
+                <tr>
+                    <th>Watchlist</th>
+                    <th>IMDb Rating</th>
+                    <th>Toiminnot</th>
+                </tr>
+            </thead>
+
+            <tbody id="table-body"></tbody>
+        </table>
+
+        <button id="random-nappi" type="button">
+            Arvo elokuva
+        </button>
+
+        <div id="random-result"></div>
+    </main>
+</body>
+</html>
